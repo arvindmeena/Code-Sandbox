@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zima OS - iOS 26 Style</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Status Bar -->
+    <div class="status-bar">
+        <div class="status-left">
+            <span class="time" id="time">9:41</span>
+        </div>
+        <div class="status-center">
+            <div class="notch"></div>
+        </div>
+        <div class="status-right">
+            <span class="status-icon">📶</span>
+            <span class="status-icon">📡</span>
+            <span class="battery">🔋 100%</span>
+        </div>
+    </div>
+
+    <!-- Main Screen -->
+    <div class="screen">
+        <!-- Wallpaper -->
+        <div class="wallpaper" id="wallpaper"></div>
+
+        <!-- Home Screen -->
+        <div class="home-screen">
+            <!-- App Grid -->
+            <div class="app-grid">
+                <div class="app-icon" data-app="files">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="icon-symbol">📁</span>
+                    </div>
+                    <span class="app-name">Files</span>
+                </div>
+
+                <div class="app-icon" data-app="settings">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #434343 0%, #000000 100%);">
+                        <span class="icon-symbol">⚙️</span>
+                    </div>
+                    <span class="app-name">Settings</span>
+                </div>
+
+                <div class="app-icon" data-app="browser">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="icon-symbol">🌐</span>
+                    </div>
+                    <span class="app-name">Browser</span>
+                </div>
+
+                <div class="app-icon" data-app="terminal">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);">
+                        <span class="icon-symbol">⌨️</span>
+                    </div>
+                    <span class="app-name">Terminal</span>
+                </div>
+
+                <div class="app-icon" data-app="photos">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                        <span class="icon-symbol">🖼️</span>
+                    </div>
+                    <span class="app-name">Photos</span>
+                </div>
+
+                <div class="app-icon" data-app="music">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="icon-symbol">🎵</span>
+                    </div>
+                    <span class="app-name">Music</span>
+                </div>
+
+                <div class="app-icon" data-app="messages">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span class="icon-symbol">💬</span>
+                    </div>
+                    <span class="app-name">Messages</span>
+                </div>
+
+                <div class="app-icon" data-app="calendar">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="icon-symbol">📅</span>
+                    </div>
+                    <span class="app-name">Calendar</span>
+                </div>
+
+                <div class="app-icon" data-app="notes">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                        <span class="icon-symbol">📝</span>
+                    </div>
+                    <span class="app-name">Notes</span>
+                </div>
+
+                <div class="app-icon" data-app="calculator">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">
+                        <span class="icon-symbol">🔢</span>
+                    </div>
+                    <span class="app-name">Calculator</span>
+                </div>
+
+                <div class="app-icon" data-app="weather">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="icon-symbol">☀️</span>
+                    </div>
+                    <span class="app-name">Weather</span>
+                </div>
+
+                <div class="app-icon" data-app="store">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="icon-symbol">🛒</span>
+                    </div>
+                    <span class="app-name">App Store</span>
+                </div>
+            </div>
+
+            <!-- Page Indicator -->
+            <div class="page-indicator">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <!-- Dock -->
+        <div class="dock">
+            <div class="dock-bg">
+                <div class="app-icon dock-icon">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="icon-symbol">📁</span>
+                    </div>
+                </div>
+                <div class="app-icon dock-icon">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="icon-symbol">🌐</span>
+                    </div>
+                </div>
+                <div class="app-icon dock-icon">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);">
+                        <span class="icon-symbol">⌨️</span>
+                    </div>
+                </div>
+                <div class="app-icon dock-icon">
+                    <div class="icon-bg" style="background: linear-gradient(135deg, #434343 0%, #000000 100%);">
+                        <span class="icon-symbol">⚙️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Control Center (Swipe from top right) -->
+    <div class="control-center" id="controlCenter">
+        <div class="control-header">
+            <h3>Control Center</h3>
+            <button class="close-btn" id="closeControl">✕</button>
+        </div>
+
+        <div class="control-grid">
+            <div class="control-item">
+                <div class="control-icon">📶</div>
+                <span>WiFi</span>
+            </div>
+            <div class="control-item">
+                <div class="control-icon">🔵</div>
+                <span>Bluetooth</span>
+            </div>
+            <div class="control-item">
+                <div class="control-icon">✈️</div>
+                <span>Airplane</span>
+            </div>
+            <div class="control-item">
+                <div class="control-icon">🔇</div>
+                <span>Silent</span>
+            </div>
+        </div>
+
+        <div class="brightness-control">
+            <div class="control-label">
+                <span>☀️</span>
+                <span>Brightness</span>
+            </div>
+            <input type="range" class="slider" value="70" min="0" max="100">
+        </div>
+
+        <div class="volume-control">
+            <div class="control-label">
+                <span>🔊</span>
+                <span>Volume</span>
+            </div>
+            <input type="range" class="slider" value="50" min="0" max="100">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
